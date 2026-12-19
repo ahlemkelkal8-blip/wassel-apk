@@ -1,0 +1,11 @@
+{
+  "appId": "dz.wassel.app",
+  "appName": "WASSEL",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true,
+    "allowNavigation": ["*"]
+  },
+  "android": { "allowMixedContent": true }
+}
